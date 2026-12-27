@@ -1,0 +1,1 @@
+NTA-Toolbox (Non-Target Analysis Toolbox), version 1.0 - interface d'analyse de données non ciblées réalisée par Esther Deshayes, Master Gestion de l'Environnement, Aix-Marseille Université, sous la supervision d'Adrien. Tanti, Laboratoire Chimie Environnement. 
